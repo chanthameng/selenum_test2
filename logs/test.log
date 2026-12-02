@@ -1,0 +1,8 @@
+2026-11-25 21:01:42 [INFO ] InventoryTest - ===== START: TC02 - Page loads with 6 products =====
+2026-11-25 21:01:43 [INFO ] InventoryTest - Login with user: standard_user
+2026-11-25 21:01:44 [INFO ] InventoryTest - Login success, URL: https://www.saucedemo.com/inventory.html
+2026-11-25 21:01:44 [DEBUG] InventoryTest - Product names: [Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings() T-Shirt (Red)]
+2026-11-25 21:01:44 [INFO ] InventoryTest - ===== END: TC02 - Page loads with 6 products =====
+2026-11-25 21:01:44 [INFO ] InventoryTest - ===== START: TC01 - Inventory page requires login =====
+2026-11-25 21:01:46 [INFO ] InventoryTest - Error message: Epic sadface: You can only access '/inventory.html' when you are logged in.
+2026-11-25 21:01:46 [INFO ] InventoryTest - ===== END: TC01 - Inventory page requires login =====
